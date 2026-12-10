@@ -1,8 +1,8 @@
 {
-  "min_version": "1.5.2",
-  "latest_version": "1.5.2",
-  "message": "This version is out of date. Download version 1.5.2 from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - if it opens without your data, see 'Updating to a new version' in its README.txt. After updating: if you hold an EU passport, tick 'I hold an EU passport' in Settings before your next refresh, or EU-only remote jobs get filtered out.",
-  "update_message": "Version 1.5.2 is on the Google Drive folder. After updating, tick 'I hold an EU passport' in Settings if you have one.",
+  "min_version": "1.5.3",
+  "latest_version": "1.5.3",
+  "message": "This version is out of date. Download version 1.5.3 from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - if it opens without your data, see 'Updating to a new version' in its README.txt. After updating, choose the cities you'd work in (Settings > Location) before your next refresh.",
+  "update_message": "Version 1.5.3 is on the Google Drive folder. After updating, choose the cities you'd work in in Settings.",
   "download_url": "https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8",
   "analytics": {
     "host": "https://eu.i.posthog.com",
