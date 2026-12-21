@@ -1,8 +1,8 @@
 {
-  "min_version": "1.5.8",
-  "latest_version": "1.5.8",
-  "message": "This version is out of date. Download the latest version from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - if it opens without your data, see 'Updating to a new version' in its README.txt. After updating, choose the cities you'd work in (Settings > Location) before your next refresh.",
-  "update_message": "Version 1.5.8 is on the Google Drive folder: Infostud shows IT jobs again instead of every job in Serbia.",
+  "min_version": "2.0.0",
+  "latest_version": "2.0.0",
+  "message": "This version is out of date. Download the latest version from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - if it opens without your data, see 'Updating to a new version' in its README.txt.",
+  "update_message": "Version 2.0 is on the Google Drive folder: jobs outside IT, many more company sites, postings open in a window over the list, and better salary estimates.",
   "download_url": "https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8",
   "analytics": {
     "host": "https://eu.i.posthog.com",
