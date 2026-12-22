@@ -1,8 +1,8 @@
 {
   "min_version": "2.0.0",
-  "latest_version": "2.0.0",
+  "latest_version": "2.0.1",
   "message": "This version is out of date. Download the latest version from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - if it opens without your data, see 'Updating to a new version' in its README.txt.",
-  "update_message": "Version 2.0 is on the Google Drive folder: jobs outside IT, many more company sites, postings open in a window over the list, and better salary estimates.",
+  "update_message": "Version 2.0.1 is on the Google Drive folder: faster scoring and refresh, better salary estimates, and a window that shows what changed in edited postings.",
   "download_url": "https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8",
   "analytics": {
     "host": "https://eu.i.posthog.com",
