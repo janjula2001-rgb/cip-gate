@@ -1,8 +1,8 @@
 {
   "min_version": "2.0.0",
-  "latest_version": "2.0.1",
+  "latest_version": "2.1.0",
   "message": "This version is out of date. Download the latest version from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - if it opens without your data, see 'Updating to a new version' in its README.txt.",
-  "update_message": "Version 2.0.1 is on the Google Drive folder: faster scoring and refresh, better salary estimates, and a window that shows what changed in edited postings.",
+  "update_message": "Version 2.1 is on the Google Drive folder. The app is now called Radiša and has a whole new look. Your data stays. Open Radisa.exe from the new zip: your old shortcut still opens the old version.",
   "download_url": "https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8",
   "analytics": {
     "host": "https://eu.i.posthog.com",
