@@ -1,8 +1,8 @@
 {
   "min_version": "2.1.0",
   "latest_version": "2.1.1",
-  "message": "The app is now called Radiša, and this old version no longer opens. Download Radisa-2.1.0.zip from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - unzip it and open Radisa.exe. Your profile, postings and settings stay. Your old shortcut opens this old version, so make a new one (see 'Updating to a new version' in README.txt).",
-  "update_message": "Version 2.1 is on the Google Drive folder. The app is now called Radiša and has a whole new look. Your data stays. Open Radisa.exe from the new zip: your old shortcut still opens the old version.",
+  "message": "The app is now called Radiša, and this old version no longer opens. Download Radisha-2.1.1.zip from the Google Drive folder: https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8 - unzip it and open Radisha.exe. Your profile, postings and settings stay. Your old shortcut opens this old version, so make a new one (see 'Updating to a new version' in README.txt).",
+  "update_message": "Version 2.1.1 is on the Google Drive folder. It fixes the blank white window some people got at start. Your data stays. Open Radisha.exe from the new zip (the name now has an h): your old shortcut still opens the old version.",
   "download_url": "https://drive.google.com/drive/folders/1pPaMj4Gy7tdQCCsuQuvJvl9zZoHpSLa8",
   "analytics": {
     "host": "https://eu.i.posthog.com",
